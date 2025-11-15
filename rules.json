@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "id": "manglik",
+      "description": "Manglik Dosha occurs when Mars is in houses 1,2,4,7,8,12 from Ascendant or Moon.",
+      "houses_trigger": [1, 2, 4, 7, 8, 12]
+    },
+    {
+      "id": "moon_sign",
+      "description": "Moon sign is the zodiac where Moon's longitude falls (each 30 degrees)."
+    },
+    {
+      "id": "vimshottari",
+      "description": "Vimshottari dasha cycle: Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury."
+    }
+  ]
+}

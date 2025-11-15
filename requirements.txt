@@ -1,0 +1,4 @@
+gradio>=3.0
+pyswisseph
+pytz
+python-dateutil
